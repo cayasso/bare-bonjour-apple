@@ -1,0 +1,5 @@
+# https://clang.llvm.org/docs/LeakSanitizer.html#suppressions
+
+# None yet. The addon polls DNSServiceRefSockFD on the uv loop and starts no
+# libdispatch queue, so the libdispatch suppressions of bare-bluetooth-apple
+# do not apply.
